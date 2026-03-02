@@ -1,0 +1,45 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.app-container {
+  display: flex;
+  height: 100%;
+}
+
+.editor-container {
+  flex: 1;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.editor-input {
+  width: 100%;
+  height: 100%;
+  font-family: monospace;
+  font-size: 14px;
+  line-height: 1.4;
+  resize: none;
+}
+
+.event-dashboard {
+  width: 300px;
+  border-left: 1px solid #ccc;
+  padding: 10px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.event-log-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.event-log-entry {
+  font-size: 12px;
+  padding: 2px 0;
+  border-bottom: 1px solid #eee;
+}
